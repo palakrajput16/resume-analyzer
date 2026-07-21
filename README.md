@@ -13,7 +13,7 @@
 
 During my internship search, I found myself constantly tailoring my resume for different roles.
 
-Sometimes I'd receive interviews, other times I'd hear nothing back. The difficult part wasn't rejection itself—it was not knowing **why**.
+Sometimes I'd receive interviews, other times I'd hear nothing back. The difficult part wasn't rejection itself; it was not knowing **why**.
 
 Was I missing important technical skills?
 
@@ -240,9 +240,9 @@ Like any resume analysis tool, this project has a few limitations.
 
 Building this project taught me that not every problem should be solved using an LLM.
 
-Some tasks—such as scoring resume similarity or identifying missing skills—benefit from deterministic, explainable algorithms.
+Some tasks such as scoring resume similarity or identifying missing skills, benefit from deterministic, explainable algorithms.
 
-Other tasks—like rewriting resume bullets or providing constructive feedback—benefit from the contextual understanding of a large language model.
+Other tasks like rewriting resume bullets or providing constructive feedback, benefit from the contextual understanding of a large language model.
 
 Combining both approaches resulted in a system that is more transparent, more reliable, and easier to explain than relying solely on AI.
 
