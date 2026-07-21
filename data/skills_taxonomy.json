@@ -1,0 +1,16 @@
+[
+  "Python", "Java", "C++", "JavaScript", "TypeScript", "SQL", "R", "Go", "Rust",
+  "Machine Learning", "Deep Learning", "Natural Language Processing", "Computer Vision",
+  "Data Analysis", "Data Visualization", "Statistics", "A/B Testing",
+  "TensorFlow", "PyTorch", "scikit-learn", "Keras", "XGBoost", "Pandas", "NumPy",
+  "React", "Angular", "Vue", "Node.js", "Django", "Flask", "FastAPI", "Spring Boot",
+  "AWS", "Azure", "Google Cloud Platform", "Docker", "Kubernetes", "CI/CD", "Jenkins",
+  "Git", "GitHub", "Linux", "Bash",
+  "MongoDB", "PostgreSQL", "MySQL", "Redis", "Elasticsearch",
+  "Tableau", "Power BI", "Excel",
+  "Agile", "Scrum", "Project Management", "Product Management",
+  "Communication", "Leadership", "Problem Solving", "Team Collaboration",
+  "REST API", "GraphQL", "Microservices", "System Design",
+  "Spark", "Hadoop", "ETL", "Data Engineering",
+  "Figma", "UI/UX Design"
+]
