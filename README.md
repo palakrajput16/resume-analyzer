@@ -7,6 +7,7 @@
 ![Google Gemini](https://img.shields.io/badge/Google-Gemini-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+**Live Demo:** https://iinzkjepkrgzqsckncrozk.streamlit.app/
 
 # Why I Built This
 
